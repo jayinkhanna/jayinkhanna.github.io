@@ -1,4 +1,4 @@
-import { Star, FileText, Github, ExternalLink } from 'lucide-react';
+import { Star, FileText, Github, ExternalLink, Globe } from 'lucide-react';
 import { ME, type Publication } from '@/lib/profile';
 import StatusBadge from './StatusBadge';
 
@@ -7,6 +7,7 @@ export default function PublicationCard({ pub, compact = false }: { pub: Publica
   const linkItems = [
     links.pdf && { href: links.pdf, label: 'PDF', icon: FileText },
     links.arxiv && { href: links.arxiv, label: 'Read on arXiv', icon: ExternalLink },
+    links.project && { href: links.project, label: 'Project Page', icon: Globe },
     links.code && { href: links.code, label: 'Code', icon: Github },
     links.poster && { href: links.poster, label: 'Poster', icon: FileText },
   ].filter(Boolean) as { href: string; label: string; icon: typeof FileText }[];

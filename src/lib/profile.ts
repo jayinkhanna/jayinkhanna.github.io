@@ -33,7 +33,7 @@ export type Publication = {
   /** One-sentence plain-language summary for skimmers. */
   tldr: string;
   /** Add links as they become available; only set ones are shown. */
-  links?: { pdf?: string; arxiv?: string; code?: string; poster?: string };
+  links?: { pdf?: string; arxiv?: string; project?: string; code?: string; poster?: string };
   note?: string;
 };
 
@@ -60,7 +60,10 @@ export const PUBLICATIONS: Publication[] = [
     status: 'Under Review',
     tldr:
       'Learns what to correct and where to correct it in unsafe text-to-image generations, without updating the generator, so that harm is removed while benign content is preserved.',
-    note: 'arXiv preprint coming soon',
+    links: {
+      arxiv: 'https://arxiv.org/abs/2612.09894',
+      project: 'https://jayinkhanna.github.io/SCULPT/',
+    },
   },
   {
     id: 'tsm',
@@ -73,7 +76,7 @@ export const PUBLICATIONS: Publication[] = [
     status: 'In Preparation',
     tldr:
       'A unified, multi-condition benchmark of 10 classical and neural speech time-scale modification models: neural models win on clean audio but are far less robust than classical DSP under degraded conditions.',
-    note: 'arXiv preprint coming soon',
+    links: { project: 'https://jayinkhanna.github.io/Robust-Speech-TSM/index.html#listen' },
   },
   {
     id: 'repair',
@@ -104,7 +107,10 @@ export const PUBLICATIONS: Publication[] = [
     status: 'Under Review',
     tldr:
       'Reads a scene graph from the model’s own intermediate previews to find which objects are harmful, then repairs the image mid-generation while keeping the rest of the scene.',
-    note: 'arXiv preprint coming soon',
+    links: {
+      arxiv: 'https://arxiv.org/abs/2612.10820',
+      project: 'https://samarthraina.github.io/SafeSG/',
+    },
   },
 ];
 
