@@ -13,5 +13,6 @@ export const NAV_LINKS = [
 export const SOCIAL_LINKS = {
   github: PROFILE.github,
   linkedin: PROFILE.linkedin,
+  scholar: PROFILE.scholar,
   email: `mailto:${PROFILE.email}`,
 };

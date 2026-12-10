@@ -2,7 +2,7 @@
 "use client";
 import ContactForm from '@/components/contact/ContactForm';
 import { SOCIAL_LINKS } from '@/lib/constants';
-import { Github, Linkedin, Mail } from 'lucide-react';
+import { GraduationCap, Github, Linkedin, Mail } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { motion } from 'framer-motion';
@@ -49,6 +49,11 @@ const ContactPage = () => {
               <Button asChild variant="outline" className="w-full justify-start border-primary text-primary hover:bg-primary/10">
                 <a href={SOCIAL_LINKS.linkedin} target="_blank" rel="noopener noreferrer">
                   <Linkedin className="mr-3 h-5 w-5" /> LinkedIn
+                </a>
+              </Button>
+              <Button asChild variant="outline" className="w-full justify-start border-primary text-primary hover:bg-primary/10">
+                <a href={SOCIAL_LINKS.scholar} target="_blank" rel="noopener noreferrer">
+                  <GraduationCap className="mr-3 h-5 w-5" /> Google Scholar
                 </a>
               </Button>
               <Popover>

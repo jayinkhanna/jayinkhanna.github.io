@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowRight, FileText, Github, Linkedin, Mail } from 'lucide-react';
+import { ArrowRight, FileText, GraduationCap, Github, Linkedin, Mail } from 'lucide-react';
 import PublicationCard from '@/components/site/PublicationCard';
 import { withBasePath } from '@/lib/utils';
 import {
@@ -153,6 +153,14 @@ export default function HomePage() {
               className="inline-flex items-center gap-2 rounded-md border border-border px-4 py-2 text-sm font-medium text-foreground hover:bg-muted"
             >
               <Linkedin className="h-4 w-4" /> LinkedIn
+            </a>
+            <a
+              href={PROFILE.scholar}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-md border border-border px-4 py-2 text-sm font-medium text-foreground hover:bg-muted"
+            >
+              <GraduationCap className="h-4 w-4" /> Google Scholar
             </a>
           </div>
         </div>

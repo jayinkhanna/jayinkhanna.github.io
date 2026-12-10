@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail } from 'lucide-react';
+import { GraduationCap, Github, Linkedin, Mail } from 'lucide-react';
 import ScrollToTopButton from '@/components/shared/ScrollToTopButton';
 import { PROFILE } from '@/lib/profile';
 
@@ -17,6 +17,9 @@ const Footer = () => (
         </a>
         <a href={PROFILE.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="hover:text-primary">
           <Linkedin className="h-5 w-5" />
+        </a>
+        <a href={PROFILE.scholar} target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" className="hover:text-primary">
+          <GraduationCap className="h-5 w-5" />
         </a>
       </div>
     </div>

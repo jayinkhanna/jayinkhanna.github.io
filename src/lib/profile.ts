@@ -12,6 +12,7 @@ export const PROFILE = {
   email: 'jayin.research@gmail.com',
   github: 'https://github.com/jayinkhanna',
   linkedin: 'https://www.linkedin.com/in/jayin-khanna-95a027212',
+  scholar: 'https://scholar.google.com/citations?user=xggpePcAAAAJ&hl=en',
   cvUrl: '/resume',
   lastUpdated: 'November 2026',
 };

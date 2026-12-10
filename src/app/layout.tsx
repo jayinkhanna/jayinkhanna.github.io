@@ -50,7 +50,7 @@ const personJsonLd = {
     { '@type': 'CollegeOrUniversity', name: 'IIT Madras' },
   ],
   knowsAbout: ['Generative models', 'Diffusion models', 'Flow matching', 'AI safety', 'LLM trustworthiness'],
-  sameAs: ['https://github.com/jayinkhanna', 'https://www.linkedin.com/in/jayin-khanna-95a027212'],
+  sameAs: ['https://github.com/jayinkhanna', 'https://www.linkedin.com/in/jayin-khanna-95a027212', 'https://scholar.google.com/citations?user=xggpePcAAAAJ&hl=en'],
 };
 
 export default function RootLayout({
