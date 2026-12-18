@@ -370,13 +370,6 @@ export const EDUCATION: {
       url: '/coursework',
     },
   },
-  {
-    degree: 'BS in Data Science and Applications (online)',
-    school: 'IIT Madras',
-    period: '2023 – 2027 (expected)',
-    lines: ['CGPA 8.80/10 · Foundation Level certificate completed'],
-    blocks: [],
-  },
 ];
 
 export const SKILLS = [

@@ -18,19 +18,6 @@ export const educationTimelineData: TimelineItem[] = [
     ],
   },
   {
-    id: 'edu_iitm',
-    date: '2023 - 2027 (Expected)',
-    title: 'B.S. in Data Science and Applications',
-    subtitle: 'IIT-Madras (Online Degree Program)',
-    description: '',
-    iconIdentifier: 'GraduationCap',
-    details: [
-      { text: 'Pursuing BS in Data Science and Applications.', iconName: 'BookOpen' },
-      { text: 'CGPA: 9.13.', iconName: 'ChevronRight' },
-      { text: '(Foundation Level Certificate to be added).', iconName: 'FileText' },
-    ],
-  },
-  {
     id: 'edu_suncity_xii',
     date: 'Completed 2022',
     title: 'Senior Secondary (Class XII - CBSE)',

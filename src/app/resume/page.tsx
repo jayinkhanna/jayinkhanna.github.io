@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import { Download } from "lucide-react";
 
-const FILE_ID = "1vMeOvpBE95XvXV2LgxSrHdH1PrPuo_Qk";
+const FILE_ID = "11XsqGA4vDjCitzm1u42k91CR1w0FxV0f";
 const PREVIEW_URL = `https://drive.google.com/file/d/${FILE_ID}/preview`;
 const VIEW_URL = `https://drive.google.com/file/d/${FILE_ID}/view`;
 const DOWNLOAD_URL = `https://drive.google.com/uc?export=download&id=${FILE_ID}`;

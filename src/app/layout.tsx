@@ -47,7 +47,6 @@ const personJsonLd = {
   affiliation: { '@type': 'CollegeOrUniversity', name: 'Indian Institute of Science, Bangalore' },
   alumniOf: [
     { '@type': 'CollegeOrUniversity', name: 'Shiv Nadar University' },
-    { '@type': 'CollegeOrUniversity', name: 'IIT Madras' },
   ],
   knowsAbout: ['Generative models', 'Diffusion models', 'Flow matching', 'AI safety', 'LLM trustworthiness'],
   sameAs: ['https://github.com/jayinkhanna', 'https://www.linkedin.com/in/jayin-khanna-95a027212', 'https://scholar.google.com/citations?user=xggpePcAAAAJ&hl=en'],

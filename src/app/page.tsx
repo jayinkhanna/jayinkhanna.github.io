@@ -117,8 +117,7 @@ export default function HomePage() {
               (IISc, ECE), where I work on <strong className="font-semibold text-foreground">joint audio-visual generative models</strong> and on <strong className="font-semibold text-foreground">diffusion models for nanobody affinity optimisation</strong>.
             </p>
             <p className="text-[0.95rem] text-foreground/85">
-              I hold a BSc (Research) in Mathematics from Shiv Nadar Institution of Eminence (Batch Topper, 2026), and
-              I am concurrently completing an online BS in Data Science from IIT Madras.
+              I hold a BSc (Research) in Mathematics from Shiv Nadar Institution of Eminence (Batch Topper, 2026).
             </p>
             <p className="text-[0.95rem] font-medium text-foreground">
               I am actively looking for fully funded PhD programs for Fall 2027.
