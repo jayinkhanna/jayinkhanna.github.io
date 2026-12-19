@@ -173,7 +173,7 @@ export const EXPERIENCE: ExperienceItem[] = [
   },
   {
     id: 'aiisc',
-    role: 'Research Intern',
+    role: 'Research Affiliate',
     org: 'AI Institute of South Carolina (AIISC) · DETONATE Group',
     orgUrl: 'https://aiisc.cse.sc.edu/',
     place: 'Remote, USA',
