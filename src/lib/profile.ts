@@ -3,7 +3,7 @@
 
 export const PROFILE = {
   name: 'Jayin Khanna',
-  headline: 'Researcher in safe and trustworthy generative models',
+  headline: 'Researcher in explainable and safe generative models',
   position: 'Project Associate-I',
   affiliation: 'Deep Representation Learning Lab, Indian Institute of Science (IISc), Bangalore',
   affiliationUrl: 'https://prathosh.in/',
@@ -307,11 +307,15 @@ export const SERVICE = [
 ];
 
 export const TEACHING = [
-  { text: 'Teaching Assistant, MAT161 Applied Linear Algebra', detail: 'Jan – Mar 2025' },
   {
-    text: 'Student Tutor, MAT101 Calculus I',
-    detail: 'Aug – Dec 2025',
-    url: 'https://drive.google.com/file/d/1tGQ-x11f1ycV019f2gaLrALpwvG4_Tyg/view?usp=sharing',
+    text: 'Agyeya AI Safety & Interpretability Research Workshop, IISc Bengaluru',
+    detail: 'Selective, invitation-only · Sep 2026',
+    url: 'https://drive.google.com/file/d/1K80rtiwM2lC7QmMfBZKSIrbJszaTvzIQ/view',
+  },
+  {
+    text: 'Undergraduate Thesis Expo',
+    detail: 'Apr 2026 · presented to a jury and the Mathematics and CS departments',
+    url: 'https://drive.google.com/file/d/15NRzEWmPazrjp7EQND-xE2XK9OhxlWKh/view?usp=sharing',
   },
   {
     text: 'Talk series (3 talks): Generative AI, a mathematical exploration of how machines learn to create',
@@ -319,10 +323,11 @@ export const TEACHING = [
     url: 'https://drive.google.com/file/d/1PJpiN_EDWALuj90zi96cOvfMRVUYJewJ/view?usp=sharing',
   },
   {
-    text: 'Undergraduate Thesis Expo',
-    detail: 'Apr 2026 · presented to a jury and the Mathematics and CS departments',
-    url: 'https://drive.google.com/file/d/15NRzEWmPazrjp7EQND-xE2XK9OhxlWKh/view?usp=sharing',
+    text: 'Student Tutor, MAT101 Calculus I',
+    detail: 'Aug – Dec 2025',
+    url: 'https://drive.google.com/file/d/1tGQ-x11f1ycV019f2gaLrALpwvG4_Tyg/view?usp=sharing',
   },
+  { text: 'Teaching Assistant, MAT161 Applied Linear Algebra', detail: 'Jan – Mar 2025' },
   {
     text: 'Polymath Jr. Summer Research (2024, 2025)',
     detail: 'Optimal-transport-based generative models and non-local models',
@@ -352,7 +357,7 @@ export const EDUCATION: {
       { kind: 'text' as const, text: 'Minor in Computer Science & Engineering · Specialisations: AI & ML, Mathematical Finance' },
       {
         kind: 'grid' as const,
-        label: 'Coursework',
+        label: 'Selected Coursework',
         items: [
           { text: 'Advanced Deep Learning', tag: 'Graduate level' },
           { text: 'Advanced Computer Vision', tag: 'Graduate level' },

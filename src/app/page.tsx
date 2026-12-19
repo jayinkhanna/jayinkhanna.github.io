@@ -91,7 +91,7 @@ export default function HomePage() {
           )}
 
           <div className="mt-5 space-y-3 text-left text-base leading-relaxed text-foreground/90">
-            <p>Currently, I work on making <strong className="font-semibold text-foreground">generative models safer and more trustworthy</strong>.</p>
+            <p>Currently, I work on making <strong className="font-semibold text-foreground">generative models more efficient &amp; safe</strong>.</p>
             <div>
               <p>Overall, my research interests are:</p>
               <ul className="mt-1.5 list-disc space-y-1 pl-5 marker:text-primary">
@@ -99,10 +99,13 @@ export default function HomePage() {
                   <strong className="font-semibold text-foreground">Generative models</strong> (diffusion and flow matching): their applications and core theory.
                 </li>
                 <li>
-                  <strong className="font-semibold text-foreground">Representation learning for vision</strong>: problems and applications that analyse and use the geometry of
-                  latent spaces.
+                  <strong className="font-semibold text-foreground">Explainability and safety</strong>: I am interested in developing techniques that uncover what causes certain
+                  behaviours in diffusion, flow and language models, and developing methods to steer them for safety and alignment.
                 </li>
-                <li><strong className="font-semibold text-foreground">Interpretability &amp; safety of generative models</strong>.</li>
+                <li>
+                  <strong className="font-semibold text-foreground">Representation learning for vision</strong>: I enjoy problems and applications that demand analysis and the use of the
+                  geometry of latent spaces.
+                </li>
               </ul>
             </div>
             <p className="text-[0.95rem] text-foreground/85">

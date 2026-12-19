@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     template: '%s | Jayin Khanna',
   },
   description:
-    'Jayin Khanna: researcher in safe and trustworthy generative models (diffusion, flow matching, LLM trustworthiness). Project Associate-I at IISc Bangalore; Rank 1, BSc (Research) Mathematics, Shiv Nadar University.',
+    'Jayin Khanna: researcher in explainable and safe generative models (diffusion, flow matching, LLM trustworthiness). Project Associate-I at IISc Bangalore; Rank 1, BSc (Research) Mathematics, Shiv Nadar University.',
   openGraph: {
     title: 'Jayin Khanna | Safe & Trustworthy Generative Models',
     description:
